@@ -1,0 +1,53 @@
+:root {
+  /* Paleta de Colores - Inspirada en Masaya */
+  --color-primario: #D4542F;        /* Rojo Masaya */
+  --color-secundario: #E8A23B;      /* Naranja Dorado */
+  --color-acento: #6B4423;          /* Marrón Tierra */
+  --color-verde: #5A7D4F;           /* Verde Artesanal */
+  --color-claro: #FFF8F0;           /* Crema Claro */
+  --color-oscuro: #2C2C2C;          /* Gris Oscuro */
+  --color-gris: #F5F5F5;            /* Gris Claro */
+  --color-blanco: #FFFFFF;
+  --color-error: #E74C3C;
+  --color-exito: #27AE60;
+
+  /* Tipografía */
+  --font-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-titulo: 'Georgia', serif;
+
+  /* Espaciado */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+
+  /* Sombras */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+
+  /* Bordes */
+  --border-radius: 8px;
+  --border-radius-lg: 12px;
+
+  /* Transiciones */
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-principal);
+  background-color: var(--color-claro);
+  color: var(--color-oscuro);
+  line-height: 1.6;
+}

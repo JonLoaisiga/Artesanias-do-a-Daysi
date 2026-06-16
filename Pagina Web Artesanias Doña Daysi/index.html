@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artesanías Doña Daysi - Masaya, Nicaragua</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navegación -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">
+        <img src="images/logo.png" alt="Logo Doña Daysi" class="logo-img">
+        <span>Artesanías Doña Daysi</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a></li>
+        <li><a href="#catalogo" class="nav-link" data-section="catalogo">Catálogo</a></li>
+        <li><a href="#contacto" class="nav-link" data-section="contacto">Contacto</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenedor Principal -->
+  <main class="main-container">
+    
+    <!-- Sección Inicio -->
+    <section id="inicio" class="section active">
+      <div class="inicio-content">
+        <h1 class="titulo-principal">Artesanías Doña Daysi</h1>
+        <p class="subtitulo">Tradición y Calidad desde Masaya</p>
+        
+        <!-- Banner y Descripción -->
+        <div class="inicio-banner para pagina web-container">
+          <img src="images/banner para pagina web.png" alt="Banner Masaya" class="inicio-banner">
+          <div class="descripcion-box">
+            <p>Bienvenido a nuestro negocio de artesanías tradicionales. Somos un emprendimiento familiar dedicado a la elaboración y venta de productos artesanales únicos, con técnicas ancestrales que reflejan la riqueza cultural de Masaya, Nicaragua.</p>
+            <p>Cada producto es elaborado con dedicación y amor, garantizando calidad y autenticidad en cada pieza.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Catálogo -->
+    <section id="catalogo" class="section">
+      <div class="catalogo-header">
+        <h2>Nuestros Productos</h2>
+        <button class="btn-agregar" id="btnAgregar">
+          <i class="fas fa-plus"></i> Agregar Producto
+        </button>
+      </div>
+
+      <!-- Formulario Agregar/Editar Producto -->
+      <div id="formularioProducto" class="formulario-modal hidden">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 id="tituloFormulario">Agregar Nuevo Producto</h3>
+            <button class="btn-cerrar" id="btnCerrarFormulario">&times;</button>
+          </div>
+          <form id="formProducto">
+            <div class="form-group">
+              <label for="nombreProducto">Nombre del Producto:</label>
+              <input type="text" id="nombreProducto" required placeholder="Ej: Cerámica Decorativa">
+            </div>
+
+            <div class="form-group">
+              <label for="descripcionProducto">Descripción:</label>
+              <textarea id="descripcionProducto" rows="4" placeholder="Describe el producto..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="precioProducto">Precio (Córdobas):</label>
+              <input type="number" id="precioProducto" min="0" step="0.01" required placeholder="0.00">
+            </div>
+
+            <div class="form-group">
+              <label for="imagenProducto">Imagen del Producto:</label>
+              <div class="imagen-input-wrapper">
+                <input type="file" id="imagenProducto" accept="image/*">
+                <div id="previewImagen" class="preview-imagen"></div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-guardar">Guardar Producto</button>
+              <button type="button" class="btn-cancelar" id="btnCancelarFormulario">Cancelar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Grid de Productos -->
+      <div id="productosGrid" class="productos-grid">
+        <!-- Los productos se cargarán aquí con JavaScript -->
+      </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section">
+      <div class="contacto-container">
+        <h2>Contacto</h2>
+        <div class="contacto-grid">
+          
+          <div class="contacto-card">
+            <i class="fas fa-phone"></i>
+            <h3>Teléfono</h3>
+            <p><a href="tel:+50525551234">+505 2555-1234</a></p>
+            <p><a href="tel:+50525559876">+505 2555-9876</a></p>
+          </div>
+
+          <div class="contacto-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Ubicación</h3>
+            <p>Masaya, Nicaragua</p>
+            <p>Barrio San Jerónimo</p>
+            <p>Calle Principal #123</p>
+          </div>
+
+          <div class="contacto-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p><a href="mailto:info@artesaniasdaysi.com">info@artesaniasdaysi.com</a></p>
+          </div>
+
+          <div class="contacto-card">
+            <i class="fas fa-clock"></i>
+            <h3>Horario</h3>
+            <p>Lunes - Viernes: 8:00 AM - 6:00 PM</p>
+            <p>Sábado: 8:00 AM - 4:00 PM</p>
+            <p>Domingo: Cerrado</p>
+          </div>
+
+        </div>
+
+        <div class="redes-sociales">
+          <h3>Síguenos en Redes Sociales</h3>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Artesanías Doña Daysi. Todos los derechos reservados. | Masaya, Nicaragua</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
